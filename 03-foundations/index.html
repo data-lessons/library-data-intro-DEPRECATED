@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="last-modified" content="2018-04-16 01:08:29 +0000">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- meta "search-domain" used for google site search function google_search() -->
+    <meta name="search-domain" value="http://data-lessons.github.io/library-data-intro-DEPRECATED">
+    <link rel="stylesheet" type="text/css" href="../assets/css/bootstrap.css" />
+    <link rel="stylesheet" type="text/css" href="../assets/css/bootstrap-theme.css" />
+    <link rel="stylesheet" type="text/css" href="../assets/css/lesson.css" />
+    
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon-lc.ico" />
+    
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+	<script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+	<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+	<![endif]-->
+    <title>Data Intro for Librarians: Foundations</title>
+  </head>
+  <body>
+    <div class="container">
+      
+<nav class="navbar navbar-default">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+
+      
+      
+
+      
+      <a class="navbar-brand" href="../">Home</a>
+
+    </div>
+    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+      <ul class="nav navbar-nav">
+
+	
+        <li><a href="../conduct/">Code of Conduct</a></li>
+
+	
+        
+        <li><a href="../setup/">Setup</a></li>
+        <li class="dropdown">
+          <a href="../" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Episodes <span class="caret"></span></a>
+          <ul class="dropdown-menu">
+            
+            <li><a href="../01-introduction/">Introduction to Library Carpentry</a></li>
+            
+            <li><a href="../02-jargon-busting/">Jargon Busting</a></li>
+            
+            <li><a href="../03-foundations/">Foundations</a></li>
+            
+            <li><a href="../04-regular-expressions/">Regular Expressions</a></li>
+            
+            <li><a href="../05-quiz/">Introduction to Data - Multiple Choice Quiz</a></li>
+            
+            <li><a href="../06-quiz-answers/">Introduction to Data - Multiple Choice Quiz (answers)"</a></li>
+            
+	    <li role="separator" class="divider"></li>
+            <li><a href="../aio/">All in one page (Beta)</a></li>
+          </ul>
+        </li>
+	
+
+	
+	
+        <li class="dropdown">
+          <a href="../" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Extras <span class="caret"></span></a>
+          <ul class="dropdown-menu">
+            <li><a href="../reference/">Reference</a></li>
+            
+            <li><a href="../about/">About</a></li>
+            
+            <li><a href="../discuss/">Discussion</a></li>
+            
+            <li><a href="../figures/">Figures</a></li>
+            
+            <li><a href="../guide/">Instructor Notes</a></li>
+            
+          </ul>
+        </li>
+	
+
+	
+        <li><a href="../license/">License</a></li>
+	
+	<li><a href="https://github.com/data-lessons/library-data-intro-DEPRECATED/edit/gh-pages/_episodes/03-foundations.md">Improve this page <span class="glyphicon glyphicon-pencil" aria-hidden="true"></span></a></li>
+	
+      </ul>
+      <form class="navbar-form navbar-right" role="search" id="search" onsubmit="google_search(); return false;">
+        <div class="form-group">
+          <input type="text" id="google-search" placeholder="Search..." aria-label="Google site search">
+        </div>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+<div class="row">
+  <div class="col-md-1">
+    <h3>
+      
+      <a href="../02-jargon-busting/"><span class="glyphicon glyphicon-menu-left" aria-hidden="true"></span><span class="sr-only">previous episode</span></a>
+      
+    </h3>
+  </div>
+  <div class="col-md-10">
+    
+    <h3 class="maintitle"><a href="../">Data Intro for Librarians</a></h3>
+    
+  </div>
+  <div class="col-md-1">
+    <h3>
+      
+      <a href="../04-regular-expressions/"><span class="glyphicon glyphicon-menu-right" aria-hidden="true"></span><span class="sr-only">next episode</span></a>
+      
+    </h3>
+  </div>
+</div>
+
+<article>
+<div class="row">
+  <div class="col-md-1">
+  </div>
+  <div class="col-md-10">
+    <h1 class="maintitle">Foundations</h1>
+  </div>
+  <div class="col-md-1">
+  </div>
+</div>
+
+
+<blockquote class="objectives">
+  <h2>Overview</h2>
+
+  <div class="row">
+    <div class="col-md-3">
+      <strong>Teaching:</strong> 45 min
+      <br/>
+      <strong>Exercises:</strong> 0 min
+    </div>
+    <div class="col-md-9">
+      <strong>Questions</strong>
+      <ul>
+	
+	<li><p>What best practice and generic skills underpin you encounters with software skills?</p>
+</li>
+	
+      </ul>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-md-3">
+    </div>
+    <div class="col-md-9">
+      <strong>Objectives</strong>
+      <ul>
+	
+	<li><p>Use best practice in using software and data</p>
+</li>
+	
+	<li><p>Recognize need for best practice</p>
+</li>
+	
+      </ul>
+    </div>
+  </div>
+
+</blockquote>
+
+<h2 id="foundations">Foundations</h2>
+
+<p>Before we crack on with using the computational tools at our disposal, I want to spend some time on some foundation level stuff - a combination of best practice and generic skills that frame what you’ll encounter across Library Carpentry.</p>
+
+<h3 id="the-computer-is-stupid">The Computer is Stupid</h3>
+
+<p>This does not mean that the computer isn’t useful. Given a repetitive task, an enumerative task, or a task that relies on memory, it can produce results faster, more accurately, and less grudgingly than you or I. Rather when I say that you should keep in mind that the computer is stupid, I mean to say that computer only does what you tell it to. If it throws up an error, it is often not your fault, rather in most cases the computer has failed to interpret what you mean because it can only work with what it knows (ergo, it is bad at interpreting). This is not to say that the people who told the computer what to tell you when it doesn’t know what to do couldn’t have done a better job with error messages, for they could. So keep in mind as we go along that if you find an error message frustrating, it isn’t the computer’s fault that it is giving you an archaic and incomprehensible error message, it is a human person’s.</p>
+
+<h3 id="why-take-an-automated-or-computational-approach">Why take an automated or computational approach</h3>
+
+<p>Otherwise known as the ‘why not do it manually?’ question. To start with, I’m not anti-manual. I do plenty of things manually that a machine could do in an automated way because either a) I don’t know how to automate the task or b) I’m unlikely to repeat the task and estimate that automating it would take longer. However once you know you’ll need to repeat a task, you have a compelling reason to consider automating it. This is one of the main areas in which programmatic ways of doing outside of IT service environments are changing library practice. Andromeda Yelton, a US based librarian closely involved in the Code4Lib movement, put together an excellent American Library Association Library Technology Report called “Coding for Librarians: Learning by Example.” The report is pitched at a real world relevance level, and in it Andromeda describes scenarios library professionals told her about where learning a little programming, usually learning ad-hoc, had made a difference to their work, to the work of their colleagues, and to the work of their library.</p>
+
+<p>Main lessons:</p>
+
+<ul>
+  <li><strong>Borrow, Borrow, and Borrow again</strong>. This is a mainstay of programming and a practice common to all skill levels, from professional programmers to people like us hacking around in libraries;</li>
+  <li><strong>The correct language to learn is the one that works in your local context</strong>. There truly isn’t a best language, just languages with different strengths and weaknesses, all of which incorporate the same fundamental principles;</li>
+  <li><strong>Consider the role of programming in professional development</strong>. That is both yours and of those you manage;</li>
+  <li><strong>Knowing (even a little) code helps you evaluate projects that use code</strong>. Programming can seem alien. Knowing some code makes you better at judging the quality of software development or planning activity that include software development</li>
+  <li><strong>Automate to make the time to do something else!</strong> Taking the time to gather together even the most simple programming skills can save time to do more interesting stuff! (even if often that more interesting stuff is learning more programming skills …)</li>
+</ul>
+
+<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Just added two annotations to <a href="https://twitter.com/nthelitz">@nthelitz</a> graphic about the geek/non-geek <a href="http://t.co/KpsRYW8zD2">pic.twitter.com/KpsRYW8zD2</a></p>&mdash; Andy Kirk (@visualisingdata) <a href="https://twitter.com/visualisingdata/status/621957383464599552">July 17, 2015</a></blockquote>
+<script async="" src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+<p>Why Automate?: see <a href="https://pbs.twimg.com/media/CKGi8bpW8AQPzOr.png">Geeks and repetitive tasks image</a>.</p>
+
+<h3 id="keyboard-shortcuts-are-your-friend">Keyboard shortcuts are your friend</h3>
+
+<p>Though we will get more computational over the course of the programme, we can start our adventure into programming - as many of you will have already - with very simple things like keyboard shortcuts. We all have our favourites. Labour saving but also exploiting this stupid machine in the best possible way. Alongside the very basic ones (ctrl+s for save; ctrl+c for copy; ctrl+x for cut; ctrl+v for paste) my favourite (in a Windows or Linux machines) is alt+tab, a keyboard shortcut that switches between programs {<strong>Trainer note</strong>: ask other helpers what their favourites are}. You can do all the lessons in Library Carpentry without keyboard shortcuts, but note that they’ll likely come up a lot.</p>
+
+<h3 id="plain-text-formats-are-your-friend">Plain text formats are your friend</h3>
+
+<p>Why? Because computers can process them!</p>
+
+<p>If you want computers to be able to process your stuff, try to get in the habit where possible of using platform-agnostic formats such as .txt for notes and .csv or .tsv for tabulated data (the latter pair are just spreadsheet formats, separated by commas and tabs respectively). These plain text formats are preferable to the proprietary formats used as defaults by Microsoft Office because they can be opened by many software packages and have a strong chance of remaining viewable and editable in the future. Most standard office suites include the option to save files in .txt, .csv and .tsv formats, meaning you can continue to work with familiar software and still take appropriate action to make your work accessible. Compared to .doc or .xls, these formats have the additional benefit of containing only machine-readable elements. Whilst using bold, italics, and colouring to signify headings or to make a visual connection between data elements is common practice, these display-orientated annotations are not (easily) machine-readable and hence can neither be queried and searched nor are appropriate for large quantities of information (the rule of thumb is if you can’t find it by CTRL+F it isn’t machine readable). Preferable are simple notation schemes such as using a double-asterisk or three hashes to represent a data feature: in my own notes, for example, three question marks indicate something I need to follow up on, chosen because <code class="highlighter-rouge">???</code> can easily be found with a CTRL+F search.</p>
+
+<p><code class="highlighter-rouge">???</code> was also chosen by me because it doesn’t clash with existing schemes. Though it is likely that notation schemes will emerge from existing individual practice, existing schema are available to represent headers, breaks, et al. One such scheme is Markdown, a lightweight markup language. Markdown files are named as .md, are machine readable, human readable, and used in many contexts - GitHub for example, renders text via Markdown. An excellent <a href="https://github.com/adam-p/markdown-here">Markdown cheat sheet is available on GitHub</a> for those who wish to follow – or adapt – this existing schema. Notepad++ http://notepad-plus-plus.org/ is recommended for Windows users as a tool to write Markdown text in, though it is by no means essential for working with .md files. Mac or Unix users may find Komodo Edit, Text Wrangler, Kate, or Atom helpful. Combined with <a href="http://pandoc.org/">pandoc</a>, a Markdown file can be exported to PDF, HTML, a formatted Word document, LaTeX or other formats, so it is a great way to create machine-readable, easily searchable documents that can be repurposed in many ways. It is a universal document converter.</p>
+
+<h3 id="naming-files-sensible-things-is-good-for-you-and-for-your-computers">Naming files sensible things is good for you and for your computers</h3>
+
+<p>Working with data is made easier by structuring your stuff in a consistent and predictable manner.</p>
+
+<p>Why?</p>
+
+<p>Without structured information, our lives would be much poorer. As library and archive people we know this. But I’ll linger on this a little longer because for working with data it is especially important.</p>
+
+<p>Examining URLs is a good way of thinking about why structuring research data in a consistent and predictable manner might be useful in your work. Good URLs represent with clarity the content of the page they identify, either by containing semantic elements or by using a single data element found across a set or majority of pages.</p>
+
+<p>A typical example of the former are the URLs used by news websites or blogging services. WordPress URLs follow the format:</p>
+
+<ul>
+  <li><code class="highlighter-rouge">ROOT/YYYY/MM/DD/words-of-title-separated-by-hyphens</code></li>
+  <li><a href="http://cradledincaricature.com/2015/07/24/code-control-and-making-the-argument-in-the-humanities/">http://cradledincaricature.com/2015/07/24/code-control-and-making-the-argument-in-the-humanities/</a></li>
+</ul>
+
+<p>A similar style is used by news agencies such as a <em>The Guardian</em> newspaper:</p>
+
+<ul>
+  <li><code class="highlighter-rouge">ROOT/SUB_ROOT/YYYY/MMM/DD/words-describing-content-separated-by-hyphens</code></li>
+  <li><a href="http://www.theguardian.com/uk-news/2014/feb/20/rebekah-brooks-rupert-murdoch-phone-hacking-trial">http://www.theguardian.com/uk-news/2014/feb/20/rebekah-brooks-rupert-murdoch-phone-hacking-trial</a></li>
+</ul>
+
+<p>In data repositories, URLs structured by a single data element are often used. The NLA’s TROVE structures its online archive using the format:</p>
+
+<ul>
+  <li><code class="highlighter-rouge">ROOT/record-type/REF</code></li>
+  <li><a href="http://trove.nla.gov.au/work/6315568">http://trove.nla.gov.au/work/6315568</a></li>
+</ul>
+
+<p>And the Old Bailey Online uses the format:</p>
+
+<ul>
+  <li>ROOT/browse.jsp?ref=REF`</li>
+  <li><a href="http://www.oldbaileyonline.org/browse.jsp?ref=OA16780417">http://www.oldbaileyonline.org/browse.jsp?ref=OA16780417</a></li>
+</ul>
+
+<p>What we learn from these examples is that a combination of semantic description and data elements make for consistent and predictable data structures that are readable both by humans and machines. Transferring this kind of pattern to your own files makes it easier to browse, to search, and to query using both the standard tools provided by operating systems and by the more advanced tools Library Carpentry will cover.</p>
+
+<p>In practice, the structure of a good archive might look something like this:</p>
+
+<ul>
+  <li>A base or root directory, perhaps called ‘work’.</li>
+  <li>A series of sub-directories such as ‘events’, ‘data’, ‘ projects’ et cetera</li>
+  <li>Within these directories are series of directories for each event, dataset or project. Introducing a naming convention here that includes a date element keeps the information organised without the need for subdirectories by, say, year or month.</li>
+</ul>
+
+<p>All this should help you remember something you were working on when you come back to it later (call it real world preservation).</p>
+
+<p>The crucial bit for our purposes, however, is the file naming convention you choose. The name of a file is important to ensuring it and its contents are easy to identify. ‘Data.xslx’ doesn’t fulfil this purpose. A title that describes the data does. And adding dating convention to the file name, associating derived data with base data through file names, and using directory structures to aid comprehension strengthens those connection.</p>
+
+
+<blockquote class="keypoints">
+  <h2>Key Points</h2>
+  <ul>
+    
+    <li><p>Data structures should be consistent and predictable</p>
+</li>
+    
+    <li><p>Consider using semantic elements or data identifiers to data directories</p>
+</li>
+    
+    <li><p>Fit and adapt your data structure to your work</p>
+</li>
+    
+    <li><p>Apply naming conventions to directories and file names to identify them, to create associations between data elements, and to assist with the long term readability and comprehension of your data structures</p>
+</li>
+    
+  </ul>
+</blockquote>
+
+</article>
+
+<div class="row">
+  <div class="col-md-1">
+    <h3>
+      
+      <a href="../02-jargon-busting/"><span class="glyphicon glyphicon-menu-left" aria-hidden="true"></span><span class="sr-only">previous episode</span></a>
+      
+    </h3>
+  </div>
+  <div class="col-md-10">
+    
+  </div>
+  <div class="col-md-1">
+    <h3>
+      
+      <a href="../04-regular-expressions/"><span class="glyphicon glyphicon-menu-right" aria-hidden="true"></span><span class="sr-only">next episode</span></a>
+      
+    </h3>
+  </div>
+</div>
+
+
+      
+      
+<footer>
+  <div class="row">
+    <div class="col-md-6" align="left">
+      <h4>
+	Copyright &copy; 2016–2018
+	
+	<a href="http://librarycarpentry.github.io/">Library Carpentry</a>
+	
+      </h4>
+    </div>
+    <div class="col-md-6" align="right">
+      <h4>
+	
+	<a href="https://github.com/data-lessons/library-data-intro-DEPRECATED/edit/gh-pages/_episodes/03-foundations.md">Edit on GitHub</a>
+	
+	/
+	<a href="https://github.com/data-lessons/library-data-intro-DEPRECATED/blob/gh-pages/CONTRIBUTING.md">Contributing</a>
+	/
+	<a href="https://github.com/data-lessons/library-data-intro-DEPRECATED/">Source</a>
+	/
+	<a href="https://github.com/data-lessons/library-data-intro-DEPRECATED/blob/gh-pages/CITATION">Cite</a>
+	/
+	<a href="https://gitter.im/LibraryCarpentry/">Contact</a>
+      </h4>
+    </div>
+  </div>
+</footer>
+
+      
+    </div>
+    
+<script src="../assets/js/jquery.min.js"></script>
+<script src="../assets/js/bootstrap.min.js"></script>
+<script src="../assets/js/lesson.js"></script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+  ga('create', 'UA-37305346-2', 'auto');
+  ga('send', 'pageview');
+</script>
+
+  </body>
+</html>
